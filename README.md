@@ -13,3 +13,8 @@ Copy `index.html`, `main.js`, `style.css`, `work/`, and `assets/` to a new branc
 - Porsche: original `image.png` from [the Porsche 911 GT3 R repository](https://github.com/MEDELBOU3/porsche_992_gt3_r).
 - SM HUB: original `images/app-cinema-catalog.jpg` and `images/discover-music-mode.jpg` from [the Android app repository](https://github.com/MEDELBOU3/SM-music-movie-android-app); composited side by side.
 - Bundled GSAP/ScrollTrigger files retain their original license headers. Manrope's OFL is included.
+
+## Scroll-led showreel
+- The desktop showreel is pinned with GSAP ScrollTrigger. Scroll position drives three chapters, media reveals, copy, and the progress indicator. Scroll upward to reverse the sequence.
+- Narrow or short viewports use full-width chapters without pinning. Reduced-motion visitors see the same content as static sections.
+- Additional images are from the SM Engine and SM HUB project repositories. The About section uses the owner-provided SM Engine Creator portrait.
