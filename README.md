@@ -18,3 +18,9 @@ Copy `index.html`, `main.js`, `style.css`, `work/`, and `assets/` to a new branc
 - The desktop showreel is pinned with GSAP ScrollTrigger. Scroll position drives three chapters, media reveals, copy, and the progress indicator. Scroll upward to reverse the sequence.
 - Narrow or short viewports use full-width chapters without pinning. Reduced-motion visitors see the same content as static sections.
 - Additional images are from the SM Engine and SM HUB project repositories. The About section uses the owner-provided SM Engine Creator portrait.
+
+## Frame by Frame direction
+
+The homepage uses an original generated campaign cover for the Kinetic Studies feature. The optional real render is the original ORRERY animation exported from SM Engine. There is no autoplay and the clip is fetched when played. The project stills in the technical case studies are original screenshots, not generated product UI. The Porsche crop and the SM HUB two-device composition are derived from project images already in this repository.
+
+The horizontal feature strip uses GSAP ScrollTrigger on wide, tall desktop viewports, native swipe/scroll on narrow ones, and a reduced-motion layout without pinning. The archive preview supports pointer and keyboard focus, and the lab print supports pointer reveal plus a Show Original control.
