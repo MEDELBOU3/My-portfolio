@@ -21,6 +21,6 @@ Copy `index.html`, `main.js`, `style.css`, `work/`, and `assets/` to a new branc
 
 ## Frame by Frame direction
 
-The homepage uses an original generated campaign cover for the Kinetic Studies feature. The optional real render is the original ORRERY animation exported from SM Engine. There is no autoplay and the clip is fetched when played. The project stills in the technical case studies are original screenshots, not generated product UI. The Porsche crop and the SM HUB two-device composition are derived from project images already in this repository.
+The homepage field film is an edited excerpt from [Dunes in the Sahara desert](https://mixkit.co/free-stock-video/dunes-in-the-sahara-desert-4149/), used under the [Mixkit Stock Video Free License](https://mixkit.co/license/modal/videoFree/). The source is real time-lapse footage, not an engine render. It was trimmed, color graded and encoded for web use without audio. No original stock download is bundled. The poster is extracted from the same graded edit.
 
-The horizontal feature strip uses GSAP ScrollTrigger on wide, tall desktop viewports, native swipe/scroll on narrow ones, and a reduced-motion layout without pinning. The archive preview supports pointer and keyboard focus, and the lab print supports pointer reveal plus a Show Original control.
+Motion preferences and data saver start with a still frame, and footage pauses off-screen or in a hidden tab. The source link is visible next to the playback control. Case studies keep real project material separate from the landscape footage. The horizontal project rail uses GSAP on larger screens and native swipe/scroll on smaller ones; the archive and Lab remain keyboard accessible.

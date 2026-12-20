@@ -4,9 +4,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#171813"><meta name="description" content="Mohamed El Bouanani. Real-time graphics, software tools, and interactive experiments from Morocco.">
 <title>Mohamed El Bouanani | Frame by Frame</title>
-<link rel="icon" href="assets/mark.svg"><link rel="preload" href="assets/cover-orrery.webp" as="image" media="(min-width: 681px)" fetchpriority="high"><link rel="preload" href="assets/cover-orrery-mobile.webp" as="image" media="(max-width: 680px)" fetchpriority="high">
-<link rel="stylesheet" href="field.css?v=1">
-<script defer src="assets/gsap.min.js"></script><script defer src="assets/ScrollTrigger.min.js"></script><script defer src="field.js?v=1"></script>
+<link rel="icon" href="assets/mark.svg"><link rel="preload" href="assets/sahara-field.webp" as="image" media="(min-width: 681px)" fetchpriority="high"><link rel="preload" href="assets/sahara-mobile.webp" as="image" media="(max-width: 680px)" fetchpriority="high">
+<link rel="stylesheet" href="field.css?v=2">
+<script defer src="assets/gsap.min.js"></script><script defer src="assets/ScrollTrigger.min.js"></script><script defer src="field.js?v=2"></script>
 </head>
 <body id="top">
 <a class="bypass" href="#work">Skip to work</a>
@@ -18,18 +18,18 @@
 <main>
 <section class="hero-field" aria-labelledby="reel-title">
  <div class="hero-visual">
-  <picture><source media="(max-width: 680px)" srcset="assets/cover-orrery-mobile.webp"><img src="assets/cover-orrery.webp" alt="" fetchpriority="high" width="1672" height="941"></picture>
-  <video class="hero-reel" data-reel src="assets/orrery-reel.webm" preload="none" playsinline muted loop aria-hidden="true"></video>
+  <picture><source media="(max-width: 680px)" srcset="assets/sahara-mobile.webp"><img src="assets/sahara-field.webp" alt="" fetchpriority="high" width="1920" height="1080"></picture>
+  <video class="hero-reel" data-reel data-src="assets/sahara-field.mp4" preload="none" playsinline muted loop aria-hidden="true"></video>
  </div>
  <div class="hero-scrim"></div>
  <p class="reel-edge mono">FIELD NOTES <span>001 / 2026</span></p>
  <div class="hero-lower">
   <div class="hero-caption">
-   <div class="now mono"><i></i><span data-reel-label>KINETIC STUDIES / COVER ART</span></div>
+   <div class="now mono"><i></i><span data-reel-label>FIELD STUDY 01 / SAHARA</span></div>
    <h1 class="display" id="reel-title">FRAME BY FRAME.</h1>
-   <a href="work/sm-engine.html">A study in motion from SM Engine <span aria-hidden="true">↗</span></a>
+   <p class="hero-intro">Creative developer / real-time graphics &amp; interactive software.</p><a href="#work" class="hero-work">Explore the work <span aria-hidden="true">↓</span></a>
   </div>
-  <div class="hero-controls"><button type="button" data-reel-toggle aria-pressed="false"><span aria-hidden="true">▶</span> Play real render</button><p data-reel-error class="mono" role="status"></p></div>
+  <div class="hero-controls"><button type="button" data-reel-toggle aria-pressed="false"><span aria-hidden="true">▶</span> Play film</button><p data-reel-error class="mono" role="status"></p><a class="footage-credit mono" href="https://mixkit.co/free-stock-video/dunes-in-the-sahara-desert-4149/">SAHARA FOOTAGE / MIXKIT ↗</a></div>
  </div>
  <div class="hero-ruler" aria-hidden="true"><i data-reel-progress></i></div>
  <div class="ticker" aria-label="Portfolio disciplines"><a href="#practice" class="ticker-label">INDEX <span aria-hidden="true">↓</span></a><div class="ticker-strip" aria-hidden="true"><div class="ticker-loop"><span>REAL-TIME GRAPHICS <b>◆</b> EDITOR TOOLS <b>◆</b> INTERACTIVE WEB <b>◆</b> ANDROID PRODUCTS <b>◆</b> MOROCCO <b>◆</b></span><span>REAL-TIME GRAPHICS <b>◆</b> EDITOR TOOLS <b>◆</b> INTERACTIVE WEB <b>◆</b> ANDROID PRODUCTS <b>◆</b> MOROCCO <b>◆</b></span></div></div><a href="#work" class="ticker-end">SELECTED WORK ↗</a></div>
@@ -44,9 +44,9 @@
 <section class="feature-wrap" aria-labelledby="featured-title">
  <header class="wrap"><div class="section-cap mono"><span>(02) FEATURED WORK</span><span data-strip-count>01 / 03</span></div><h2 class="display" id="featured-title">THE CUT.</h2></header>
  <div class="feature-stage" data-feature-stage><div class="feature-strip" data-feature-strip>
-  <a class="feature-card field-engine" href="work/sm-engine.html"><img src="assets/cover-orrery.webp" alt="" width="1672" height="941" loading="eager"><div class="feature-meta mono"><span>01 / KEY ART</span><span>DESKTOP SOFTWARE</span></div><h3 class="display">SM ENGINE<span>↗</span></h3></a>
-  <a class="feature-card field-car" href="work/porsche.html"><img src="assets/field-porsche.webp" alt="" width="1280" height="780" loading="eager"><div class="feature-meta mono"><span>02 / NUMBER 91</span><span>INTERACTIVE WEB</span></div><h3 class="display">PORSCHE 911<span>↗</span></h3></a>
-  <a class="feature-card field-hub" href="work/sm-hub.html"><img src="assets/field-hub.webp" alt="" width="1280" height="780" loading="eager"><div class="feature-meta mono"><span>03 / TWO MODES</span><span>ANDROID PRODUCT</span></div><h3 class="display">SM HUB<span>↗</span></h3></a>
+  <a class="feature-card field-engine" href="work/sm-engine.html"><img src="assets/engine-work.webp" alt="Urban scene open in the SM Engine editor" width="1600" height="840" loading="lazy"><div class="feature-meta mono"><span>01 / EDITOR CAPTURE</span><span>DESKTOP SOFTWARE</span></div><h3 class="display">SM ENGINE<span>↗</span></h3></a>
+  <a class="feature-card field-car" href="work/porsche.html"><img src="assets/field-porsche.webp" alt="" width="1280" height="780" loading="lazy"><div class="feature-meta mono"><span>02 / NUMBER 91</span><span>INTERACTIVE WEB</span></div><h3 class="display">PORSCHE 911<span>↗</span></h3></a>
+  <a class="feature-card field-hub" href="work/sm-hub.html"><img src="assets/field-hub.webp" alt="" width="1280" height="780" loading="lazy"><div class="feature-meta mono"><span>03 / TWO MODES</span><span>ANDROID PRODUCT</span></div><h3 class="display">SM HUB<span>↗</span></h3></a>
  </div></div>
 </section>
 <section class="archive-field wrap" id="work" aria-labelledby="archive-title">

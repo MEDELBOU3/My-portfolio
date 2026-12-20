@@ -13,3 +13,31 @@
 @media(max-width:355px){.mast nav{gap:8px;font-size:9px}.wordmark{font-size:16px}.hero-caption h1{font-size:47px}.hero-caption>a{font-size:11px}.archive-row small,.archive-row>span{font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}.ticker-loop{animation:none!important}.lens-expose{clip-path:none}.lens-footer button{display:none}}
 .field-case .case-bar{background:var(--ink);color:var(--chalk)}.field-case .case-bar a{border-color:#d8c9a772;color:var(--chalk)}.field-case .case-bar a:hover{color:var(--acid)}.field-case .case-hero{border-bottom:4px solid var(--signal);height:clamp(270px,57vh,730px);aspect-ratio:auto;margin:0}.field-case .case-hero img{object-position:center 48%}.field-case .case-hero figcaption{position:absolute;left:var(--gutter);bottom:13px;color:#fff1cf;background:#171813d6;padding:8px 10px}.field-case .case-body,.field-case .case-chapters{color:var(--ink)}.field-case .case-body h1,.field-case .case-chapters h2,.field-case .case-feature h3{font-family:var(--display);font-weight:800;letter-spacing:-.018em;text-transform:uppercase}.field-case .case-body p,.field-case .case-feature p{color:#3a3b31}.field-case .case-feature figcaption{color:var(--chalk)}.field-case .case-feature{border-color:var(--rule)}.field-case .case-links a{border-color:var(--ink)}.field-case .case-links a:first-child{background:var(--signal);color:var(--ink);border-color:var(--ink)}.field-case .case-links a:hover{background:var(--ink);color:var(--chalk)}.field-case .case-chapters a:hover{color:#a7341a}
+
+/* Sahara field film: keep the foreground readable without masking the dunes. */
+html{scroll-padding-top:74px}
+.mast{position:fixed;transition:background .24s ease,padding .24s ease}
+.mast.mast-compact{background:#171813f5;border-bottom:1px solid #f6efdb22;padding-block:12px}
+.mast nav a[aria-current="location"]{color:var(--acid);text-decoration:underline;text-underline-offset:6px}
+.hero-visual img,.hero-reel{object-position:56% 47%}
+.hero-field.has-video-frame .hero-reel{opacity:1}
+.hero-scrim{background:linear-gradient(0deg,#17130fef 0%,#17130f76 24%,#17130f19 51%,transparent 73%),linear-gradient(180deg,#11120e55,transparent 28%),linear-gradient(90deg,#16141038,transparent 62%)}
+.hero-caption h1{font-size:clamp(56px,8.9vw,144px);max-width:9.6em;text-wrap:wrap}
+.hero-intro{margin-top:13px;font-size:clamp(13px,1.3vw,18px);color:var(--chalk);line-height:1.45}
+.hero-caption .hero-work{display:inline-flex;align-items:center;gap:23px;padding:9px 13px;background:var(--signal);color:var(--ink);font-size:13px;font-weight:800;margin-top:17px}
+.hero-work:hover,.hero-work:focus-visible{background:var(--chalk)}
+.hero-caption .hero-work span{color:inherit}
+.hero-controls .footage-credit{display:block;margin-top:10px;color:var(--chalk);font-size:9px;text-underline-offset:3px;text-decoration:underline}
+.field-case .case-hero-engine{height:auto;max-height:none;aspect-ratio:2.1;background:#20211c}
+.field-case .case-hero-engine img{object-fit:contain}
+@media(max-width:780px){
+  html{scroll-padding-top:58px}
+  .mast.mast-compact{padding-block:10px}
+  .hero-visual img,.hero-reel{object-position:56% 45%}
+  .hero-caption h1{font-size:clamp(56px,13.7vw,100px);max-width:8em}
+  .hero-lower{gap:12px}
+  .hero-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .hero-controls .footage-credit{margin:0;font-size:8px}
+  .hero-intro{max-width:26ch;margin-top:10px}
+  .hero-caption .hero-work{margin-top:11px}
+}
