@@ -1,248 +1,82 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10110f">
-  <meta name="description" content="Mohamed El Bouanani — Creative developer and computer science student building real-time 3D tools, interactive systems and digital products.">
-  <title>Mohamed El Bouanani — Creative Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
-  <script src="https://unpkg.com/split-type"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10110f"><meta name="description" content="Mohamed El Bouanani builds real-time 3D tools, interactive experiences, and digital products.">
+<title>Mohamed El Bouanani / Creative Developer</title>
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/engine-hero.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<script defer src="assets/gsap.min.js"></script><script defer src="assets/ScrollTrigger.min.js"></script><script defer src="main.js"></script>
 </head>
 <body>
-  <div class="preloader" id="preloader" aria-hidden="true">
-    <div class="preloader-top"><span>ME / PORTFOLIO</span><span>INDEPENDENT DIGITAL PRACTICE</span></div>
-    <div class="preloader-center"><span class="preloader-mark">M<span>.</span></span><span class="preloader-status">INITIALIZING EXPERIENCE <i></i></span></div>
-    <div class="preloader-bottom"><span>CREATIVE DEVELOPER</span><span id="load-progress">00%</span></div>
-    <div class="preloader-line"><span id="load-line"></span></div>
+<a class="skip" href="#work">Skip to work</a>
+<header class="site-head" id="top">
+<a href="#top" class="brand" aria-label="Mohamed El Bouanani home"><span class="mark">M<span>.</span></span><span>MOHAMED<br>EL BOUANANI</span></a>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
+<a class="source" href="https://github.com/MEDELBOU3">GITHUB <span aria-hidden="true">↗</span></a>
+</header>
+<main>
+<section class="hero" aria-labelledby="intro">
+  <img class="hero-image" src="assets/engine-hero.webp" alt="" fetchpriority="high">
+  <canvas class="hero-fx" aria-hidden="true"></canvas>
+  <div class="hero-grade"></div>
+  <div class="viewfinder" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="hero-top mono"><span><i class="signal"></i> INDEPENDENT CREATIVE DEVELOPER</span><span>BASED IN MOROCCO / 2026</span></div>
+  <div class="hero-copy">
+    <p class="mono hero-kicker">01 / REAL-TIME WORLDS</p>
+    <h1 id="intro"><span class="clip"><span>Software</span></span><span class="clip"><span>you can <em>feel.</em></span></span></h1>
+    <p class="hero-deck">I’m Mohamed. I build real-time 3D tools, interactive experiences, and digital products.</p>
   </div>
-
-  <div class="noise" aria-hidden="true"></div>
-  <div class="cursor-dot" aria-hidden="true"></div>
-  <div class="cursor-ring" aria-hidden="true"></div>
-
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Mohamed El Bouanani home"><span class="brand-symbol">M<span>.</span></span><span class="brand-name">MOHAMED<br>EL BOUANANI</span></a>
-    <nav class="desktop-nav" aria-label="Main navigation">
-      <a href="#work">WORK <span>01</span></a>
-      <a href="#approach">APPROACH <span>02</span></a>
-      <a href="#about">ABOUT <span>03</span></a>
-    </nav>
-    <a class="header-contact magnetic" href="#contact"><span>LET'S TALK</span><b>↗</b></a>
-    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-  </header>
-
-  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-    <div class="menu-overlay-top">
-      <a class="menu-overlay-brand" href="#top">M<span>.</span> / MOHAMED EL BOUANANI</a>
-      <button class="menu-close" id="menu-close" type="button" aria-label="Close navigation">CLOSE <i>×</i></button>
-    </div>
-    <div class="mobile-menu-inner">
-      <span class="eyebrow">INDEX / 2026 — MOROCCO</span>
-      <a href="#work"><span>Selected work</span><sup>01</sup></a>
-      <a href="#lab"><span>Experiments & lab</span><sup>02</sup></a>
-      <a href="#approach"><span>Approach</span><sup>03</sup></a>
-      <a href="#about"><span>About Mohamed</span><sup>04</sup></a>
-      <a href="#contact"><span>Contact</span><sup>05</sup></a>
-      <div class="menu-overlay-bottom">
-        <span>INDEPENDENT CREATIVE DEVELOPMENT</span>
-        <span>SCROLL LESS. EXPLORE MORE. ↗</span>
-      </div>
-    </div>
+  <div class="hero-foot">
+    <a href="#work" class="hero-cta">Explore my work <span aria-hidden="true">↓</span></a>
+    <div class="hero-caption mono"><span>FRAME 01 / SM ENGINE</span><span>ACTUAL PROJECT CAPTURE</span></div>
   </div>
-
-  <main id="top">
-    <section class="hero" id="hero">
-      <canvas id="fluid-canvas" aria-hidden="true"></canvas>
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="hero-meta">
-        <span class="eyebrow hero-kicker">INDEPENDENT CREATIVE DEVELOPER</span>
-        <span class="hero-location"><i class="status-dot"></i> BASED IN MOROCCO <span class="meta-sep">/</span> WORKING WORLDWIDE</span>
-      </div>
-      <div class="hero-title-wrap">
-        <h1 class="hero-title" aria-label="I build what doesn't exist yet">
-          <span class="hero-line"><span class="hero-word">I BUILD</span></span>
-          <span class="hero-line hero-line-middle"><span class="hero-word">WHAT <em>DOESN'T</em></span></span>
-          <span class="hero-line hero-line-last"><span class="hero-word">EXIST <span class="outline-word">YET.</span></span></span>
-        </h1>
-      </div>
-      <div class="hero-bottom">
-        <p class="hero-intro">I’m Mohamed — a computer science student and creative developer exploring the space between <strong>engineering, real-time graphics and digital experiences.</strong></p>
-        <a href="#work" class="scroll-cue magnetic"><span>SCROLL TO EXPLORE</span><b>↓</b></a>
-        <div class="hero-index"><span>PORTFOLIO</span><strong>2026</strong><span>01 — 05</span></div>
-      </div>
-      <div class="hero-side-note">DESIGN WITH INTENT. ENGINEER WITH CURIOSITY.</div>
-    </section>
-
-    <section class="intro-strip section-pad">
-      <div class="section-label"><span>01 / THE PRACTICE</span><span>THINK · DESIGN · BUILD</span></div>
-      <div class="intro-copy">
-        <p class="reveal-copy">I like making ambitious ideas <em>real.</em> From browser-based experiences to the architecture of a 3D creation engine, I work across the layers that make digital products feel considered, responsive and alive.</p>
-        <a class="text-link" href="#about">A LITTLE MORE ABOUT ME <span>↗</span></a>
-      </div>
-    </section>
-
-    <section class="work-section section-pad" id="work">
-      <div class="section-heading">
-        <div><span class="eyebrow">02 / SELECTED WORK</span><h2>Things made<br><em>with intent.</em></h2></div>
-        <p class="section-aside">A selection of ongoing experiments and products. Each project is an opportunity to understand a system more deeply.</p>
-      </div>
-
-      <div class="project-list">
-        <article class="project project-featured" data-project="01">
-          <a class="project-visual project-engine" href="https://github.com/MEDELBOU3/SM-Engine" target="_blank" rel="noreferrer" aria-label="Open SM Engine repository">
-            <div class="visual-topline"><span>01 / CREATION SOFTWARE</span><span>2024 — ONGOING</span></div>
-            <div class="engine-art">
-              <div class="engine-window">
-                <div class="engine-window-bar"><span class="window-dots">● ● ●</span><span>SM ENGINE / WORKSPACE</span><span>VIEWPORT 01</span></div>
-                <div class="engine-window-body">
-                  <div class="engine-tool-rail"><i></i><i></i><i></i><i></i><i></i></div>
-                  <div class="engine-view"><div class="engine-axis">X <b>Y</b> Z</div><div class="engine-cube"><span></span></div><div class="engine-view-label">PERSPECTIVE / REALTIME</div></div>
-                  <div class="engine-inspector"><span>OUTLINER</span><i></i><i></i><i></i><span>TRANSFORM</span><i></i><i></i></div>
-                </div>
-                <div class="engine-timeline"><span>TIMELINE</span><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              </div>
-              <div class="engine-stamp">BUILD<br>YOUR<br>WORLD<span>↗</span></div>
-            </div>
-            <div class="visual-bottomline"><span>JAVASCRIPT / THREE.JS / ELECTRON</span><span>OPEN PROJECT ↗</span></div>
-          </a>
-          <div class="project-info">
-            <div class="project-number">01</div>
-            <div class="project-title-group"><h3>SM Engine</h3><p>A modular real-time 3D creation and game-development environment.</p></div>
-            <div class="project-tags"><span>CREATIVE SOFTWARE</span><span>REAL-TIME 3D</span><span>DESKTOP</span></div>
-            <a class="project-arrow magnetic" href="https://github.com/MEDELBOU3/SM-Engine" target="_blank" rel="noreferrer" aria-label="Visit SM Engine on GitHub">↗</a>
-          </div>
-          <p class="project-detail">An evolving editor and runtime bringing modeling, animation, gameplay systems, rendering and export workflows into one environment.</p>
-        </article>
-
-        <article class="project project-offset" data-project="02">
-          <a class="project-visual project-aether" href="https://medelbou3.github.io/SM4movies.v2.0.0/" target="_blank" rel="noreferrer" aria-label="Open AuraStream live project">
-            <div class="visual-topline"><span>02 / MEDIA EXPERIENCE</span><span>WEB APPLICATION</span></div>
-            <div class="aether-art">
-              <div class="aether-poster poster-one"><span>THE<br>LAST<br>LIGHT</span><small>ORIGINAL SERIES</small></div>
-              <div class="aether-poster poster-two"><span>AFTER<br>THE<br>HOUR</span><small>NEW RELEASE</small></div>
-              <div class="aether-ui"><div class="aether-ui-top">AURASTREAM <span>DISCOVER&nbsp;&nbsp; FILMS&nbsp;&nbsp; SERIES</span></div><div class="aether-ui-title">Stories worth<br><em>staying for.</em></div><div class="aether-ui-foot">CURATED FOR YOUR NEXT WATCH <b>▶</b></div></div>
-            </div>
-            <div class="visual-bottomline"><span>HTML / CSS / JAVASCRIPT / TMDB / FIREBASE</span><span>LIVE EXPERIENCE ↗</span></div>
-          </a>
-          <div class="project-info">
-            <div class="project-number">02</div>
-            <div class="project-title-group"><h3>AuraStream</h3><p>A media discovery experience built around a streaming-style interface.</p></div>
-            <div class="project-tags"><span>WEB APP</span><span>TMDB API</span><span>FIREBASE</span></div>
-            <a class="project-arrow magnetic" href="https://github.com/MEDELBOU3/SM4movies.v2.0.0" target="_blank" rel="noreferrer" aria-label="Visit AuraStream on GitHub">↗</a>
-          </div>
-          <p class="project-detail">A client-side media platform exploring discovery, watchlists, user-specific data and connected entertainment features.</p>
-        </article>
-
-        <article class="project project-third" data-project="03">
-          <a class="project-visual project-cinema" href="https://medelbou3.github.io/smcinema/" target="_blank" rel="noreferrer" aria-label="Open SMCinema">
-            <div class="visual-topline"><span>03 / CONTENT PLATFORM</span><span>2024 — 2026</span></div>
-            <div class="cinema-art">
-              <div class="cinema-poster c-poster-a"><span>NO<br>RETURN</span><small>THRILLER / 2026</small></div>
-              <div class="cinema-poster c-poster-b"><span>BLUE<br>HORIZON</span><small>DRAMA / 2025</small></div>
-              <div class="cinema-poster c-poster-c"><span>THE<br>ORBIT</span><small>SCI-FI / 2026</small></div>
-              <div class="cinema-caption"><span>SM CINEMA</span><strong>FIND YOUR<br>NEXT STORY.</strong><small>FILMS · SERIES · ANIME · LIVE CHANNELS</small></div>
-            </div>
-            <div class="visual-bottomline"><span>HTML / CSS / JAVASCRIPT / TMDB</span><span>LIVE EXPERIENCE ↗</span></div>
-          </a>
-          <div class="project-info">
-            <div class="project-number">03</div>
-            <div class="project-title-group"><h3>SMCinema</h3><p>A broad entertainment interface for films, series, anime and channels.</p></div>
-            <div class="project-tags"><span>CONTENT PLATFORM</span><span>API INTEGRATION</span></div>
-            <a class="project-arrow magnetic" href="https://github.com/MEDELBOU3/smcinema" target="_blank" rel="noreferrer" aria-label="Visit SMCinema on GitHub">↗</a>
-          </div>
-          <p class="project-detail">A content-rich web experience using TMDB metadata, category browsing, search, recommendations and responsive layouts.</p>
-        </article>
-
-        <article class="project project-offset project-fourth" data-project="04">
-          <a class="project-visual project-motion" href="https://github.com/MEDELBOU3/Motion-Capture-Animation-System" target="_blank" rel="noreferrer" aria-label="Open motion capture system repository">
-            <div class="visual-topline"><span>04 / TECHNICAL EXPERIMENT</span><span>ANIMATION SYSTEMS</span></div>
-            <div class="motion-art">
-              <div class="motion-grid"></div>
-              <div class="motion-skeleton"><i class="joint j1"></i><i class="joint j2"></i><i class="joint j3"></i><i class="joint j4"></i><i class="joint j5"></i><i class="joint j6"></i><i class="joint j7"></i><i class="joint j8"></i><i class="joint j9"></i><i class="joint j10"></i><i class="joint j11"></i><i class="joint j12"></i></div>
-              <div class="motion-readout"><span>CAPTURE SESSION / 001</span><strong>MOTION<br>IN DATA.</strong><small>POSE · TRACK · ANALYZE</small></div>
-            </div>
-            <div class="visual-bottomline"><span>ANIMATION / INTERACTIVE SYSTEMS</span><span>VIEW REPOSITORY ↗</span></div>
-          </a>
-          <div class="project-info">
-            <div class="project-number">04</div>
-            <div class="project-title-group"><h3>Motion Capture System</h3><p>A technical exploration of motion capture and animation workflows.</p></div>
-            <div class="project-tags"><span>RESEARCH</span><span>ANIMATION</span></div>
-            <a class="project-arrow magnetic" href="https://github.com/MEDELBOU3/Motion-Capture-Animation-System" target="_blank" rel="noreferrer" aria-label="Visit motion capture repository">↗</a>
-          </div>
-          <p class="project-detail">A focused experiment in connecting movement data with digital character and animation workflows.</p>
-        </article>
-      </div>
-      <div class="all-work"><span>MORE EXPERIMENTS, CODE & NOTES</span><a href="https://github.com/MEDELBOU3?tab=repositories" target="_blank" rel="noreferrer">EXPLORE ALL REPOSITORIES <b>↗</b></a></div>
-    </section>
-
-
-    <section class="lab-section section-pad" id="lab">
-      <div class="section-label"><span>03 / CURRENT FOCUSES</span><span>RESEARCH · SYSTEMS · EXPERIMENTS</span></div>
-      <div class="lab-heading lab-heading-editorial">
-        <div><span class="eyebrow">WHAT I KEEP EXPLORING</span><h2>Ideas worth<br><em>working on.</em></h2></div>
-        <p>I’m drawn to problems that sit between theory and implementation — understanding how a system works, then building a version of it that can be tested, experienced and improved.</p>
-      </div>
-      <div class="lab-index" aria-label="Current technical interests">
-        <a class="lab-row" href="https://github.com/MEDELBOU3/SM-Engine" target="_blank" rel="noreferrer">
-          <span class="lab-row-number">01</span><span class="lab-row-title">Real-time 3D systems</span><span class="lab-row-description">Engine architecture, rendering, physics, terrain and creative tooling.</span><span class="lab-row-tags">SM ENGINE · WEBGL</span><span class="lab-row-arrow">↗</span>
-        </a>
-        <a class="lab-row" href="https://github.com/MEDELBOU3/Motion-Capture-Animation-System" target="_blank" rel="noreferrer">
-          <span class="lab-row-number">02</span><span class="lab-row-title">Animation & movement</span><span class="lab-row-description">Character systems, motion data and the relationship between movement and digital scenes.</span><span class="lab-row-tags">MOTION · ANIMATION</span><span class="lab-row-arrow">↗</span>
-        </a>
-        <a class="lab-row" href="https://github.com/MEDELBOU3" target="_blank" rel="noreferrer">
-          <span class="lab-row-number">03</span><span class="lab-row-title">Algorithms & AI</span><span class="lab-row-description">Exploring computational ideas through prototypes, experiments and measurable results.</span><span class="lab-row-tags">COMPUTER SCIENCE · AI</span><span class="lab-row-arrow">↗</span>
-        </a>
-        <a class="lab-row" href="https://github.com/MEDELBOU3" target="_blank" rel="noreferrer">
-          <span class="lab-row-number">04</span><span class="lab-row-title">Interfaces & digital products</span><span class="lab-row-description">Building useful applications with thoughtful interaction, structure and visual clarity.</span><span class="lab-row-tags">WEB · PRODUCT DESIGN</span><span class="lab-row-arrow">↗</span>
-        </a>
-      </div>
-      <div class="lab-index-footer"><span>ONGOING, NEVER FINISHED</span><a href="https://github.com/MEDELBOU3?tab=repositories" target="_blank" rel="noreferrer">FOLLOW THE WORK ON GITHUB ↗</a></div>
-    </section>
-
-    <section class="approach-section section-pad" id="approach">
-      <div class="section-label"><span>04 / HOW I THINK</span><span>ENGINEERING × EXPRESSION</span></div>
-      <div class="approach-heading"><h2 class="reveal-heading">Curiosity is<br>the <em>starting point.</em></h2><p>I’m interested in what happens when visual thinking meets technical depth — when an interface becomes a tool, an idea becomes a system, and a system becomes something people can use.</p></div>
-      <div class="discipline-grid">
-        <div class="discipline"><span>01</span><h3>Creative<br>Development</h3><p>Interactive websites, motion systems, visual storytelling and experiences that respond to people.</p><div class="discipline-line"></div></div>
-        <div class="discipline"><span>02</span><h3>Real-time<br>3D & Graphics</h3><p>Three.js, WebGL, rendering experiments, spatial interfaces and tools for making in 3D.</p><div class="discipline-line"></div></div>
-        <div class="discipline"><span>03</span><h3>Software<br>Architecture</h3><p>Modular systems, runtime design, performance thinking and engineering for complex products.</p><div class="discipline-line"></div></div>
-        <div class="discipline"><span>04</span><h3>AI &<br>Exploration</h3><p>Computer science, algorithms and applied experiments driven by questions worth investigating.</p><div class="discipline-line"></div></div>
-      </div>
-      <div class="stack-line"><span>TOOLS I WORK WITH</span><div class="stack-marquee"><div class="stack-track"><span>JAVASCRIPT</span><i>✳</i><span>THREE.JS</span><i>✳</i><span>WEBGL</span><i>✳</i><span>GSAP</span><i>✳</i><span>ELECTRON</span><i>✳</i><span>PYTHON</span><i>✳</i><span>C++</span><i>✳</i><span>HTML / CSS</span><i>✳</i><span>JAVASCRIPT</span><i>✳</i><span>THREE.JS</span><i>✳</i><span>WEBGL</span><i>✳</i><span>GSAP</span><i>✳</i><span>ELECTRON</span><i>✳</i><span>PYTHON</span><i>✳</i><span>C++</span><i>✳</i><span>HTML / CSS</span><i>✳</i></div></div></div>
-    </section>
-
-    <section class="about-section section-pad" id="about">
-      <div class="section-label"><span>05 / THE PERSON</span><span>BEYOND THE SCREEN</span></div>
-      <div class="about-layout">
-        <div class="about-title"><span class="eyebrow">A NOTE ABOUT ME</span><h2>Always<br>building.<br><em>Always looking.</em></h2></div>
-        <div class="about-body">
-          <p class="about-lead">I’m Mohamed El Bouanani, a computer science and artificial intelligence student from Morocco.</p>
-          <p>I enjoy creating things from the ground up and understanding how complex systems work internally. My interests move between game-engine architecture, real-time graphics, animation, web applications, algorithms and interface design.</p>
-          <p>Outside the code, I’m drawn to photography and graphic design — and to the visual language of architecture, machines, landscapes and cinema. I’m also fascinated by Formula 1 engineering and would love to explore Japan one day.</p>
-          <div class="about-signoff"><span>KEEP MAKING<br>THINGS THAT MATTER.</span><span class="signature">Mohamed.</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="contact-top"><span class="eyebrow">06 / HAVE SOMETHING IN MIND?</span><span class="contact-location">MOROCCO · OPEN TO THE WORLD</span></div>
-      <h2>Let's make<br><em>it matter.</em></h2>
-      <a class="contact-mail magnetic" href="mailto:simo.elb.2005@gmail.com"><span>simo.elb.2005@gmail.com</span><b>↗</b></a>
-      <div class="contact-bottom">
-        <div class="contact-socials" aria-label="Social media links"><a href="https://github.com/MEDELBOU3" target="_blank" rel="me noopener noreferrer">GITHUB ↗</a><a href="https://www.facebook.com/Simo.lbou3" target="_blank" rel="me noopener noreferrer">FACEBOOK ↗</a><a href="https://www.instagram.com/simo_elb_3/" target="_blank" rel="me noopener noreferrer">INSTAGRAM ↗</a><a href="https://www.youtube.com/@digitalvortex203" target="_blank" rel="me noopener noreferrer">YOUTUBE ↗</a><a href="https://x.com/Simo_Elbou3" target="_blank" rel="me noopener noreferrer">X ↗</a></div>
-        <span class="footer-note">DESIGNED & BUILT WITH INTENTION.</span>
-        <a class="back-top" href="#top">BACK TO TOP ↑</a>
-      </div>
-    </section>
-  </main>
-
-  <script src="main.js" defer></script>
-</body>
-</html>
+</section>
+<section class="work wrap" id="work" aria-labelledby="work-title">
+  <div class="section-index mono"><span><i class="signal"></i> 01 / PROJECT INDEX</span><span>THREE FEATURED PROJECTS</span></div>
+  <div class="section-heading"><h2 id="work-title">Selected work<span>.</span></h2><p>From the tools that make a 3D world to the experiences you can explore inside one.</p></div>
+  <div class="projects">
+    <article class="project wide" data-project="sm-engine">
+      <a class="tile" href="work/sm-engine.html" aria-label="View SM Engine case study">
+        <div class="media engine"><img loading="lazy" decoding="async" src="assets/engine-work.webp" alt="SM Engine real-time 3D editor showing a scene"><span class="media-tag mono">01 / DESKTOP SOFTWARE</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+        <div class="tile-label"><h3>SM Engine</h3><span class="mono">REAL-TIME 3D / EDITOR</span></div>
+      </a>
+    </article>
+    <article class="project" data-project="porsche">
+      <a class="tile" href="work/porsche.html" aria-label="View Porsche 911 case study">
+        <div class="media porsche"><img loading="lazy" decoding="async" src="assets/porsche.webp" alt="Interactive Porsche 911 GT3 R project"><span class="media-tag mono">02 / WEB EXPERIENCE</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+        <div class="tile-label"><h3>Porsche 911 GT3 R</h3><span class="mono">INTERACTIVE 3D</span></div>
+      </a>
+    </article>
+    <article class="project" data-project="sm-hub">
+      <a class="tile" href="work/sm-hub.html" aria-label="View SM HUB case study">
+        <div class="media hub"><img loading="lazy" decoding="async" src="assets/hub.webp" alt="The SM HUB Android app’s cinema and music screens"><span class="media-tag mono">03 / MOBILE APP</span><span class="open-arrow" aria-hidden="true">↗</span></div>
+        <div class="tile-label"><h3>SM HUB</h3><span class="mono">ANDROID / MEDIA</span></div>
+      </a>
+    </article>
+  </div>
+  <div class="archive mono"><span>MORE FROM THE LAB</span><div><a href="https://github.com/MEDELBOU3/Motion-Capture-Animation-System">Motion Capture ↗</a><a href="https://medelbou3.github.io/SM4movies.v2.0.0/">AuraStream ↗</a><a href="https://medelbou3.github.io/smcinema/">SMCinema ↗</a><a href="https://github.com/MEDELBOU3?tab=repositories">All repositories ↗</a></div></div>
+</section>
+<section class="about wrap" id="about" aria-labelledby="about-title">
+ <div class="section-index mono"><span><i class="signal"></i> 02 / ABOUT</span><span>MOROCCO</span></div>
+ <div class="about-grid"><h2 id="about-title">Mohamed<br>El Bouanani<span>.</span></h2><div><p>I’m an independent creative developer interested in the place where engineering meets visual design. I work on the tools behind a scene as much as the scene itself: editors, rendering systems, animation, and the interfaces people use to bring them together.</p><ul class="skills mono"><li>REAL-TIME GRAPHICS</li><li>CREATIVE DEVELOPMENT</li><li>SOFTWARE TOOLS</li></ul></div></div>
+</section>
+</main>
+<footer class="contact wrap" id="contact">
+ <div class="section-index mono"><span><i class="signal"></i> 03 / CONTACT</span><a href="#top">BACK TO TOP ↑</a></div>
+ <a class="contact-link" href="https://github.com/MEDELBOU3">Find me on GitHub<span>↗</span></a>
+ <div class="footer-line mono"><span>MOHAMED EL BOUANANI</span><span>INDEPENDENT PORTFOLIO / 2026</span></div>
+</footer>
+<dialog class="project-dialog" aria-labelledby="case-title"></dialog>
+<!-- PROJECT TEMPLATES -->
+<template id="case-sm-engine"><header class="case-bar"><span class="mono">MOHAMED EL BOUANANI / WORK</span><button class="case-close mono" type="button">CLOSE ×</button></header>
+  <div class="case-hero"><img src="assets/engine-work.webp" alt="SM Engine editor and scene viewport"></div>
+  <section class="case-body wrap"><div><span class="mono">01 / CREATIVE SOFTWARE</span><h1 id="case-title">SM Engine</h1></div><div><p>An evolving desktop editor for building real-time 3D scenes. Modeling tools, terrain, lighting, animation and gameplay workflows share one JavaScript-based editor and runtime.</p><div class="case-links"><a href="https://github.com/MEDELBOU3/SM-Engine">GitHub repository ↗</a><a href="https://medelbou3.github.io/SM-Engine/">Project website ↗</a></div></div></section><figure class="case-shot wrap"><img src="assets/engine-detail.webp" loading="lazy" alt="An example scene from SM Engine"><figcaption class="mono">An example scene from SM Engine</figcaption></figure></template>
+<template id="case-porsche"><header class="case-bar"><span class="mono">MOHAMED EL BOUANANI / WORK</span><button class="case-close mono" type="button">CLOSE ×</button></header>
+  <div class="case-hero"><img src="assets/porsche.webp" alt="Porsche 911 GT3 R interactive showcase"></div>
+  <section class="case-body wrap"><div><span class="mono">02 / INTERACTIVE 3D</span><h1 id="case-title">Porsche 911 GT3 R</h1></div><div><p>A browser-based 3D showcase built around a Porsche 911 GT3 R. The project explores how vehicle presentation, camera control and interaction can share the same scene.</p><div class="case-links"><a href="https://github.com/MEDELBOU3/porsche_992_gt3_r">Project repository ↗</a><a href="https://medelbou3.github.io/porsche_992_gt3_r/">Open 3D demo ↗</a></div></div></section></template>
+<template id="case-sm-hub"><header class="case-bar"><span class="mono">MOHAMED EL BOUANANI / WORK</span><button class="case-close mono" type="button">CLOSE ×</button></header>
+  <div class="case-hero"><img src="assets/hub.webp" alt="Cinema and music screens from SM HUB"></div>
+  <section class="case-body wrap"><div><span class="mono">03 / ANDROID MEDIA APP</span><h1 id="case-title">SM HUB</h1></div><div><p>An Android app that brings music and cinema into one interface. It includes separate discovery modes, saved media and subtitle tools for film playback.</p><div class="case-links"><a href="https://github.com/MEDELBOU3/SM-music-movie-android-app">Project repository ↗</a><a href="https://medelbou3.github.io/SM-music-movie-android-app/">Project website ↗</a></div></div></section><figure class="case-shot wrap"><img src="assets/hub-detail.webp" loading="lazy" alt="Cinema catalog and music discovery screens"><figcaption class="mono">Cinema catalog and music discovery screens</figcaption></figure></template>
+</body></html>
